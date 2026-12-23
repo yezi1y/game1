@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <title>The Winter Ball · 年末舞会</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <canvas width="1440" height="810"></canvas>
+      <div id="ui" hidden>
+        <header>
+          <span class="pill" id="loc"></span><button id="time"></button
+          ><button id="book">舞卡</button><button id="sound">♫ 开</button>
+        </header>
+        <div id="pad"><i></i></div>
+        <button id="act" hidden>查看</button>
+      </div>
+      <section id="cover">
+        <small>LOMBARDIA　✦　DICEMBRE</small>
+        <h1>The Winter Ball</h1>
+        <small>年 末 舞 会　 ·　 CASSANO 的一晚</small
+        ><button id="start">推 开 大 门　›</button>
+        <div>走到金色出口换场　·　碰到宾客交谈　·　建议横屏</div>
+      </section>
+      <section id="pop" hidden></section>
+    </main>
+    <script src="game.js"></script>
+  </body>
+</html>

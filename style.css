@@ -1,0 +1,239 @@
+* {
+  box-sizing: border-box;
+  touch-action: manipulation;
+  user-select: none;
+}
+body {
+  margin: 0;
+  background: #100e18;
+  color: #fff2d4;
+  font:
+    16px Georgia,
+    "Songti SC",
+    serif;
+  display: grid;
+  place-items: center;
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
+}
+main {
+  width: min(100vw, 177.77vh);
+  width: min(100vw, 177.77dvh);
+  aspect-ratio: 16/9;
+  position: relative;
+  container-type: inline-size;
+}
+canvas {
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+  display: block;
+}
+header,
+footer {
+  position: absolute;
+  left: 2%;
+  right: 2%;
+  display: flex;
+  align-items: center;
+  gap: 0.6em;
+  pointer-events: none;
+}
+header {
+  top: 3%;
+}
+footer {
+  bottom: 2%;
+  justify-content: center;
+}
+button,
+.pill {
+  pointer-events: auto;
+  border: 1px solid #d7af7399;
+  border-radius: 2em;
+  padding: 0.6em 1.1em;
+  background: #201925ef;
+  color: #ffedcc;
+  font: inherit;
+  cursor: pointer;
+}
+button:hover,
+button:focus-visible {
+  background: #633442;
+  color: white;
+}
+header,
+footer {
+  font-size: clamp(12px, 1.55cqw, 20px);
+}
+#loc {
+  margin-right: auto;
+  letter-spacing: 0.12em;
+}
+section {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: #130e20aa;
+  overflow: auto;
+}
+article {
+  width: min(88%, 620px);
+  padding: 1.4em;
+  background: #201927fa;
+  border: 1px solid #cb9e66;
+  border-radius: 12px;
+  line-height: 1.7;
+  font-size: clamp(14px, 1.85cqw, 21px);
+  box-shadow: 0 8px 60px #12091488;
+}
+b {
+  color: #efc181;
+  letter-spacing: 0.1em;
+}
+p {
+  margin: 0.5em 0;
+}
+article button {
+  padding: 0.4em 0.9em;
+  margin: 0.28em 0.4em 0 0;
+  font-size: 0.92em;
+}
+#cover {
+  background: linear-gradient(#130e2033, #100d20b0 39%, #130c19db);
+  text-align: center;
+  align-content: center;
+  gap: 2cqw;
+}
+h1 {
+  font:
+    italic 10cqw/0.95 Georgia,
+    serif;
+  margin: 0;
+  letter-spacing: -0.05em;
+  text-shadow: 0 5px 24px #110711;
+}
+small {
+  letter-spacing: 0.32em;
+  color: #f8d9a2;
+  font-size: clamp(10px, 1.45cqw, 18px);
+}
+#start {
+  background: #f2dbad;
+  color: #38202a;
+  padding: 0.7em 2.3em;
+  margin-top: 2cqw;
+  font-size: clamp(14px, 2cqw, 23px);
+}
+#cover div {
+  font-size: clamp(11px, 1.5cqw, 18px);
+  opacity: 0.82;
+}
+#pop.talk {
+  align-items: end;
+  background: linear-gradient(transparent 45%, #100914aa);
+  padding-bottom: 2%;
+}
+.talk article {
+  width: 90%;
+  max-width: 920px;
+  padding: 0.9em 1.3em;
+}
+.talk p {
+  margin: 0.15em 0;
+}
+.talk button:only-child {
+  float: right;
+}
+#pad {
+  position: absolute;
+  left: 2%;
+  bottom: 3%;
+  width: 12%;
+  aspect-ratio: 1;
+  background: #21192a55;
+  border: 1px solid #fff6;
+  border-radius: 100%;
+  touch-action: none;
+  display: none;
+}
+#pad i {
+  position: absolute;
+  inset: 30%;
+  border-radius: 100%;
+  background: #ffe8bd99;
+  pointer-events: none;
+}
+#act {
+  position: absolute;
+  right: 2%;
+  bottom: 3%;
+  font-size: clamp(12px, 1.6cqw, 20px);
+}
+[hidden] {
+  display: none !important;
+}
+@media (pointer: coarse) {
+  #pad {
+    display: block;
+  }
+}
+@media (orientation: portrait) {
+  main {
+    width: 100vw;
+  }
+  header {
+    top: -52px;
+    gap: 4px;
+  }
+  footer {
+    bottom: -54px;
+  }
+  button,
+  .pill {
+    padding: 0.6em 0.75em;
+  }
+  #act {
+    bottom: -110px;
+  }
+  #pad {
+    width: 80px;
+    bottom: -145px;
+  }
+  section,
+  #pop.talk {
+    inset: -25dvh 0;
+    align-content: center;
+    background: #100c19c9;
+  }
+  #cover {
+    background: linear-gradient(#160f20aa, #160f2088, #160f20aa);
+    gap: 5vw;
+  }
+  h1 {
+    font-size: 13vw;
+  }
+  .talk article {
+    margin-top: 32vh;
+  }
+}
+.where {
+  font-size: 0.82em;
+  color: #efcb98;
+}
+article {
+  max-height: 95%;
+  overflow: auto;
+}
+section:not(.talk) article p {
+  margin: 0.32em 0;
+}
+@media (max-height: 460px) {
+  section:not(.talk) article {
+    font-size: 14px;
+    line-height: 1.45;
+    padding: 0.9em;
+  }
+}
